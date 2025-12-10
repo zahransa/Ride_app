@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "812158139828",
+    "project_id": "ride-app-58dd8",
+    "storage_bucket": "ride-app-58dd8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812158139828:android:d5dc4717ca261a4dcec6e1",
+        "android_client_info": {
+          "package_name": "com.example.ride_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD48HR1kbaghZLlE3-K_BGJQqC-V_TNtkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
